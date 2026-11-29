@@ -576,7 +576,7 @@ HC.Locale.Register("zhCN", {
     ["Family reunion!"] = "家族团聚！",
     ["Family reunions"] = "家族团聚",
     ["Highest level: %s, %d"] = "最高等级：%s，%d级",
-    ["House %s: met %d"] = "%s家族：见过%d人",
+    ["House %s: met %s"] = "%s家族：见过%s人",
     ["Other houses too"] = "其他家族也显示",
     ["Preview: a reunion shows like this"] = "预览：团聚会这样显示",
     ["Saved in your Screenshots folder, without these buttons."] = "保存到Screenshots文件夹，不带这些按钮。",

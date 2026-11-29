@@ -26,7 +26,7 @@ local function AddHouse(tooltip, surname)
         return
     end
     added[tooltip] = true
-    tooltip:AddLine(string.format(L["House %s: met %d"], surname, met), C.text3[1], C.text3[2], C.text3[3])
+    tooltip:AddLine(string.format(L["House %s: met %s"], surname, Kin.MetText(met)), C.text3[1], C.text3[2], C.text3[3])
     tooltip:Show()
 end
 

@@ -32,8 +32,8 @@ local RACES = {
     Alliance = { "Human", "Dwarf", "Gnome", "NightElf" },
     Horde = { "Orc", "Tauren", "Troll", "Scourge" },
 }
-local SURNAMES = { Stormhold = 34, Fairwind = 21, Ironvale = 17, Ashbrook = 13, Brightwater = 12, Duskmantle = 9,
-    Greywood = 7 }
+local SURNAMES = { Stormhold = 1000, Fairwind = 620, Ironvale = 410, Ashbrook = 260, Brightwater = 175, Duskmantle = 90,
+    Greywood = 40 }
 
 -- Their made-up meetings: places on each side (zone, subzone, and whether it's a town), what
 -- they said, and starter gear every version of the game has (robes, trousers, boots, weapons).

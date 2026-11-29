@@ -878,7 +878,7 @@ local function PaintStats()
             nameRow.fill:SetVertexColor(accent[1], accent[2], accent[3], 0.6)
             nameRow.fill:SetWidth(math.max(4, nameRow:GetWidth() * name.count / top))
             nameRow.text:SetText(name.name)
-            nameRow.count:SetText(tostring(name.count))
+            nameRow.count:SetText(Kin.MetText(name.count))
             nameRow:Show()
         else
             nameRow:Hide()

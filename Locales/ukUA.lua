@@ -578,7 +578,7 @@ HC.Locale.Register("ukUA", {
     ["Family reunion!"] = "Родинна зустріч!",
     ["Family reunions"] = "Родинні зустрічі",
     ["Highest level: %s, %d"] = "Найвищий рівень: %s, %d",
-    ["House %s: met %d"] = "Рід %s: зустрінуто %d",
+    ["House %s: met %s"] = "Рід %s: зустрінуто %s",
     ["Other houses too"] = "І інші роди",
     ["Preview: a reunion shows like this"] = "Приклад: так виглядає зустріч",
     ["Saved in your Screenshots folder, without these buttons."] = "Зберігається в теку Screenshots, без цих кнопок.",

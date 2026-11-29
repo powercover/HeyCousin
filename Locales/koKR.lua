@@ -578,7 +578,7 @@ HC.Locale.Register("koKR", {
     ["Family reunion!"] = "가족 상봉!",
     ["Family reunions"] = "가족 상봉",
     ["Highest level: %s, %d"] = "최고 레벨: %s, %d",
-    ["House %s: met %d"] = "%s 가문: %d명 만남",
+    ["House %s: met %s"] = "%s 가문: %s명 만남",
     ["Other houses too"] = "다른 가문도",
     ["Preview: a reunion shows like this"] = "미리 보기: 상봉은 이렇게 보여요",
     ["Saved in your Screenshots folder, without these buttons."] = "Screenshots 폴더에 저장돼요. 이 버튼은 빼고요.",

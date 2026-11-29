@@ -15,9 +15,10 @@ local NEAR_FOR = 150
 -- A relative found by a search counts as online this long after it.
 local ONLINE_FOR = 5 * 60
 -- The surnames you meet: trimmed to the 200 met most once there are 400. Each counts the players
--- you met with it, each once: up to 150 of them, then it counts no more.
+-- you met with it, each once: up to 1000 of them, then it counts no more ("1000+"). (It was 150
+-- until 1.3.2: those counts go on from where they are.)
 local SURNAMES_KEEP, SURNAMES_MAX = 200, 400
-local NAMES_MAX = 150
+local NAMES_MAX = 1000
 -- Each relative's meetings: the first one and the latest, this many in all (the count goes on).
 local MEETINGS_KEEP = 100
 -- what they said, when you met in /say: this long at most
@@ -385,6 +386,12 @@ function Kin.ForgetRealms()
             HeyCousinDB.surnameCount = math.max((HeyCousinDB.surnameCount or 1) - 1, 0)
         end
     end
+end
+
+-- A surname's count as it shows: "1000+" once it's full.
+function Kin.MetText(count)
+    count = tonumber(count) or 0
+    return count >= NAMES_MAX and (NAMES_MAX .. "+") or tostring(count)
 end
 
 -- Every player you see counts once toward the surnames you meet most.

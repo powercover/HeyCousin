@@ -572,7 +572,7 @@ HC.Locale.Register("esES", {
     ["Family reunion!"] = "¡Reunión familiar!",
     ["Family reunions"] = "Reuniones familiares",
     ["Highest level: %s, %d"] = "Nivel más alto: %s, %d",
-    ["House %s: met %d"] = "Casa %s: %d conocidos",
+    ["House %s: met %s"] = "Casa %s: %s conocidos",
     ["Other houses too"] = "También otras casas",
     ["Preview: a reunion shows like this"] = "Así se verá una reunión",
     ["Saved in your Screenshots folder, without these buttons."] = "Se guarda en tu carpeta Screenshots, sin estos botones.",

@@ -2740,6 +2740,16 @@ check(next(HeyCousinDB.surnames) == nil and HeyCousinDB.surnameCount == 0, "old 
 Mock.units.mouseover = bob
 Mock.Fire("UPDATE_MOUSEOVER_UNIT")
 check(HeyCousinDB.surnames.Stone == 1, "and count again, one a player")
+-- a surname full at the old 150 counts on from there, nothing else touched
+local oldNames = {}
+for i = 1, 150 do oldNames["p" .. i] = true end
+HC = Mock.Boot("forever", { setupDone = true, surnames = { Bank = 150, Stone = 7 }, surnameCount = 2,
+    surnameNames = { Bank = oldNames, Stone = { a = true } } })
+Mock.units.mouseover = { name = "Penny", surname = "Bank", guid = "Player-1-PENNY", class = "MAGE", faction = "Alliance" }
+Mock.Fire("UPDATE_MOUSEOVER_UNIT")
+check(HeyCousinDB.surnames.Bank == 151 and HeyCousinDB.surnames.Stone == 7 and HeyCousinDB.surnameNames.Bank.p1,
+    "a surname full at 150 counts on, and your counts are kept: " .. tostring(HeyCousinDB.surnames.Bank))
+check(HC.Kin.MetText(151) == "151" and HC.Kin.MetText(1000) == "1000+", "full at 1000: 1000+")
 NoErrors(HC, "the surnames you meet")
 end)()
 

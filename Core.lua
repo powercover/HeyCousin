@@ -1,6 +1,6 @@
 local addonName, HC = ...
 
-HC.VERSION = "1.3.1"
+HC.VERSION = "1.3.2"
 HC.AUTHOR = "powercover"
 
 local Utils = HC.Utils

@@ -476,7 +476,7 @@ HC.Locale.Register("koKR", {
     ["%s isn't one of your other characters."] = "%s: 내 다른 캐릭터가 아니에요.",
     ["take a cousin off your list"] = "사촌을 목록에서 빼기",
     ["%s isn't in your family."] = "%s: 내 가족에 없어요.",
-    ["The %s button can whisper them, with your own hello: Settings, %s."] = "%s 버튼으로 나만의 인사를 귓속말할 수 있어요: 설정, %s.",
+    ["Surnames you meet most count up to 1000 players each, not 150. Your counts are kept."] = "자주 만나는 성씨를 150명이 아니라 1000명까지 세요. 기존 기록은 그대로예요.",
     ["Find a profession"] = "전문 기술 찾기",
     ["No cousin with the addon has %s."] = "애드온을 쓰는 사촌 중 %s 기술이 있는 사람이 없어요.",
     ["Tank"] = "방어 전담",

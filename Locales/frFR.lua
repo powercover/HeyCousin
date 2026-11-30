@@ -476,7 +476,7 @@ HC.Locale.Register("frFR", {
     ["%s isn't one of your other characters."] = "%s n'est pas l'un de tes autres personnages.",
     ["take a cousin off your list"] = "retirer un cousin de ta liste",
     ["%s isn't in your family."] = "%s ne fait pas partie de ta famille.",
-    ["The %s button can whisper them, with your own hello: Settings, %s."] = "Le bouton %s peut le chuchoter, avec ton propre bonjour : Options, %s.",
+    ["Surnames you meet most count up to 1000 players each, not 150. Your counts are kept."] = "Les noms les plus croisés comptent jusqu'à 1000 joueurs, pas 150. Tes comptes sont gardés.",
     ["Find a profession"] = "Chercher un métier",
     ["No cousin with the addon has %s."] = "Aucun cousin qui a l'addon n'a %s.",
     ["Tank"] = "Tank",

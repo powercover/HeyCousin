@@ -41,7 +41,7 @@ local bridge
 -- What's new in this version: the version number's tooltip.
 local function News()
     return {
-        string.format(L["The %s button can whisper them, with your own hello: Settings, %s."], L["Hey cousin!"], L["Alerts"]),
+        L["Surnames you meet most count up to 1000 players each, not 150. Your counts are kept."],
     }
 end
 

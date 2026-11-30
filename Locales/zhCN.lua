@@ -474,7 +474,7 @@ HC.Locale.Register("zhCN", {
     ["%s isn't one of your other characters."] = "%s 不是你的其他角色。",
     ["take a cousin off your list"] = "把表亲从列表中移除",
     ["%s isn't in your family."] = "%s 不在你的家族中。",
-    ["The %s button can whisper them, with your own hello: Settings, %s."] = "%s按钮可以用你自己的招呼密语对方：设置，%s。",
+    ["Surnames you meet most count up to 1000 players each, not 150. Your counts are kept."] = "最常遇到的姓氏现在最多计 1000 人，而不是 150。你的记录都保留着。",
     ["Find a profession"] = "查找专业",
     ["No cousin with the addon has %s."] = "装了插件的本家都没有%s。",
     ["Tank"] = "坦克",

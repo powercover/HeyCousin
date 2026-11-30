@@ -1,4 +1,10 @@
-# Hey Cousin! 1.3.1
+# Hey Cousin! 1.3.2
+
+- **Surnames you meet most** count up to 1000 players each: they stopped at 150, so the most common ones
+  all showed 150. A full one shows "1000+", in the list and in tooltips. Your saved counts are kept and go
+  on from where they are.
+
+## 1.3.1
 
 - **The "Hey cousin!" button can whisper:** in Settings, Alerts, choose "Say it out loud" (as before) or
   "Whisper them", and write your own hello, with `{name}` for their name. Empty, it's the usual one.

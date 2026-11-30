@@ -470,7 +470,7 @@ HC.Locale.Register("ruRU", {
     ["%s isn't one of your other characters."] = "%s — не твой другой персонаж.",
     ["take a cousin off your list"] = "убрать кузена из списка",
     ["%s isn't in your family."] = "%s нет в твоей семье.",
-    ["The %s button can whisper them, with your own hello: Settings, %s."] = "Кнопка «%s» может шепнуть кузену твоё приветствие: Настройки, %s.",
+    ["Surnames you meet most count up to 1000 players each, not 150. Your counts are kept."] = "Частые фамилии считают до 1000 игроков, а не до 150. Твои счёты сохранены.",
     ["Find a profession"] = "Найти профессию",
     ["No cousin with the addon has %s."] = "Ни у кого из кузенов с аддоном нет: %s.",
     ["Tank"] = "Танк",
